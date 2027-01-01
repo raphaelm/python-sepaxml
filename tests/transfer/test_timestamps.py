@@ -54,7 +54,7 @@ SAMPLE_RESULT = b"""
 <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.03" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <CstmrCdtTrfInitn>
     <GrpHdr>
-      <MsgId>20211002081735-9050218037f5</MsgId>
+      <MsgId>20211002201735-9050218037f5</MsgId>
       <CreDtTm>2021-10-02T20:17:35</CreDtTm>
       <NbOfTxs>2</NbOfTxs>
       <CtrlSum>30.60</CtrlSum>
